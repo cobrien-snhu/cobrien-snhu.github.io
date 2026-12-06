@@ -1,2 +1,5 @@
 title: Caitlyn OBrien
-remote_theme: gem 'alembic-jekyll-theme', '>= 4.1'
+remote_theme: daviddarnes/alembic@main
+
+plugins:
+  - jekyll-remote-theme
