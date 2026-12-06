@@ -1,2 +1,2 @@
 title: Caitlyn OBrien
-theme: gem 'alembic-jekyll-theme', '>= 4.1'
+remote_theme: gem 'alembic-jekyll-theme', '>= 4.1'
