@@ -68,3 +68,73 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 100px;
 }
+
+// Hero Section
+.hero {
+  padding: 80px, 0;
+}
+
+.hero-eyebrow {
+  color: $secondaryAccentColour;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 16px 0 24px;
+}
+
+.hero h1 span {
+  color: $accentColour;
+}
+
+.hero p {
+  color: $secondaryTextColour;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+// Buttons
+.btn-primary, .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background-color: $accentColour;
+  color: $backgroundColour;
+}
+
+.btn-primary:hover {
+  background-color: $secondaryAccentColour;
+  color: $backgroundColour;
+}
+
+.btn-secondary {
+  border: 1px solid $borderColour;
+  color: $headingColour;
+}
+
+.btn-secondary:hover {
+  border-color: $accentColour;
+  color: $accentColour;
+}
