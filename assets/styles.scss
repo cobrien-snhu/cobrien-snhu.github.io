@@ -2,6 +2,8 @@
 title: false
 styles: true
 ---
+// Google Fonts Import
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 // backgrounds
 $backgroundColour: #191B1A;
@@ -22,5 +24,21 @@ $surfaceColour: #242725;
 $secondaryTextColour: #B5B2AA;
 $secondaryAccentColour: #A5B5A0;
 $borderColour: #383D39;
+
+// Typography
+$bodytype: (
+  font-family: "Inter, sans-serif",
+  regular: 400,
+  bold: 700,
+  italic: italic,
+  cap-height: 0.73
+);
+
+$headingtype: (
+  font-family: '"Manrope", sans-serif',
+  regular: 400,
+  bold: 700,
+  cap-height: 0.73
+);
 
 @import "alembic";
