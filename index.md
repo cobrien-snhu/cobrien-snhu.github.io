@@ -1,8 +1,23 @@
 ---
 layout: page
-title: Caitlyn OBrien
-feature_image: "20260806_203104.jpg"
+<!-- title: Caitlyn OBrien -->
+<!-- feature_image: "20260806_203104.jpg" -->
 ---
+
+<section class="hero">
+   <span class="hero-eyebrow">Hello, I'm Caity</span>
+   <h1>Software Developer &amp;<br>
+      <span>Creative Problem Solver.</span>
+   </h1>
+
+   <p>Building thoughtful, user-centered solutions with intuitive design and efficient architecture.</p>
+
+   <div class="hero-actions">
+      <a href="#projects" class="btn-primary">Explore My Work</a>
+      <a href="https://github.com/cobrien-snhu" class="btn-secondary">Github</a>
+   </div>
+</section>
+   
 ## About<br/>
 I need to fill this in but will probably do it at the last minute like I usually do!
 
