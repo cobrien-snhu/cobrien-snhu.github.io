@@ -7,13 +7,13 @@ feature_image: "20260806_203104.jpg"
 I need to fill this in but will probably do it at the last minute like I usually do!
 
 ## Projects<br/>
-*  [Shelfy](#Shelfy)<br/>
-    * [About Shelfy](#About-Shelfy)<br/>
-    * [Shelfy: The Original](#Shelfy:-The-Original)<br/>
-    * [Code Review](#Shelfy-Code-Review-Video)<br/>
-    * [Enhancement One](#Enhancement-One)<br/>
-    * [Enhancement Two](#Enhancement-Two)<br/>
-    * [Enhancement Three](#Enhancement-Three)<br/>
+*  [Shelfy](#shelfy)<br/>
+    * [About Shelfy](#about-shelfy)<br/>
+    * [Shelfy: The Original](#shelfy-the-original)<br/>
+    * [Code Review](#shelfy-code-review-video)<br/>
+    * [Enhancement One](#enhancement-one)<br/>
+    * [Enhancement Two](#enhancement-two)<br/>
+    * [Enhancement Three](#enhancement-three)<br/>
     
 
 ## Shelfy
