@@ -4,17 +4,23 @@ styles: true
 ---
 
 // backgrounds
-$backgroundColour: #333333;
-$codeBackgroundColour: #32302e;
-$featureBackgroundColour: #32302e;
+$backgroundColour: #191B1A;
+$codeBackgroundColour: #242725;
+$featureBackgroundColour: #242725;
+$accentColour: #D99A6C;
 
 // text
-$headingColour: #f2efe9;
-$bodyColour: #d9d4cb;
-$linkColour: #e0a96d;
-$hoverColour: #f0c08a;
+$headingColour: #F5F1E8;
+$bodyColour: #F5F1E8;
+$linkColour: #D99A6C;
+$hoverColour: #A5B5A0;
+$focusColour: #A5B5A0;
+$captionColour: #B5B2AA;
 
 // accent colors
-$accentColour: #e0a96d;
+$surfaceColour: #242725;
+$secondaryTextColour: #B5B2AA;
+$secondaryAccentColour: #A5B5A0;
+$borderColour: #383D39;
 
 @import "alembic";
