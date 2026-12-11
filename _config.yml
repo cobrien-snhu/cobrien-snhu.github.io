@@ -4,3 +4,15 @@ remote_theme: daviddarnes/alembic@main
 plugins:
   - jekyll-remote-theme
   - jemoji
+
+navigation_header:
+- title: Home
+  url: /
+- title: About
+  url: /#about
+- title: Projects
+  url: /#projects
+- title: Skills
+  url: /#skills
+- title: Contact
+  url: /#contact
