@@ -42,3 +42,29 @@ $headingtype: (
 );
 
 @import "alembic";
+
+// Navigation bar
+.header {
+  background-color: $surfaceColor;
+  border-bottom: 1px solid $borderColour;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav--header a {
+  color: $secondaryTextColour;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-description: none;
+  transition: color 0.2s ease;
+}
+
+.nav--header a:hover {
+  color: $accentColour;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
