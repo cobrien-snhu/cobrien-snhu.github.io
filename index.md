@@ -14,7 +14,7 @@ layout: page
 
    <div class="hero-actions">
       <a href="#projects" class="btn-primary">Explore My Work</a>
-      <a href="https://github.com/cobrien-snhu" class="btn-secondary">Github</a>
+      <a href="https://github.com/cobrien-snhu" class="btn-secondary">GitHub</a>
    </div>
 </section>
    
@@ -22,20 +22,32 @@ layout: page
 I need to fill this in but will probably do it at the last minute like I usually do!
 
 ## Projects<br/>
-*  [Shelfy](#shelfy)<br/>
-    * [About Shelfy](#about-shelfy)<br/>
-    * [Shelfy: The Original](#shelfy-the-original)<br/>
-    * [Code Review](#shelfy-code-review-video)<br/>
-    * [Enhancement One](#enhancement-one)<br/>
-    * [Enhancement Two](#enhancement-two)<br/>
-    * [Enhancement Three](#enhancement-three)<br/>
-    
-
+<div class="project-card">
+   <div class="project-info">
+      <span class="section-eyebrow">Featured Capstone Project</span>
+      <h3>Shelfy</h3>
+      <span class="project-subtitle">Inventory Management Application</span>
+      <p>Shelfy is an inventory app I started in my CS 360 Mobile Architect and Programming class at SNHU.<br>
+         I was inspired to create it to help my mom with her soap-making business. The app is meant to be used by hobbyists or small businesses to easily keep track of their inventory or collection in a cozy interface meant to provide a sense of comfort to the user.</p>
+         <div class="tech-stack">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">Android</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">Room</span>
+            <span class="tech-tag">MVVM</span>
+         </div>
+         <a href="#shelfy" class="btn-primary">Explore Shelfy -></a>
+   </div>
+   <div class="project-preview">
+      <img src="/assets/shelfy-preview.png"
+           alt="Shelfy application interface">
+   </div>
+</div>
 ## Shelfy
 <br/>
 ### About Shelfy
 <br/>
-:sparkles: Shelfy is an inventory app I started in my CS 360 Mobile Architect and Programming class at SNHU. I was inspired to create it to help my mom with her soap-making business. It uses Google Firestore and Firebase for user and database management. The app is meant to be used by hobbyists or small businesses to easily keep track of their inventory or collection in a cozy interface meant to provide a sense of comfort to the user.<br/>
+:sparkles: <br/>
 <br/>
 Shelfy can be used online or offline, as a guest or a registered user, and has customizable attributes to fit multiple items and purposes.<br/>
 <br/>
