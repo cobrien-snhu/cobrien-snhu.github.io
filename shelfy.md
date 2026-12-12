@@ -21,13 +21,11 @@ permalink: /shelfy/
 ## Shelfy: The Original
 
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/original-artifact" %}
-
+<br/>
 ## Shelfy Code Review Video
-<br/>
 {% include video-player.html video_id="FE8pGj7zcKc" title="2026 Capstone Project Code Review" %}
-<br/>
 [Watch on YouTube](https://youtu.be/FE8pGj7zcKc)
-
+<br/>
 <!-- Enhancement One -->
 <section class="enhancement" id="enhancement-one">
   <div class="enhancement-header">
@@ -42,7 +40,7 @@ permalink: /shelfy/
   </div>
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-one" %}
 </section>
-
+<br/>
 <!-- Enhancement Two -->
 <section class="enhancement" id="enhancement-two">
   <div class="enhancement-header">
@@ -57,7 +55,7 @@ permalink: /shelfy/
   </div>
 {% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/enhancement-two" %}
 </section>
-
+<br/>
 <!-- Enhancement Three -->
 <section class="enhancement" id="enhancement-three">
   <div class="enhancement-header">
