@@ -20,6 +20,8 @@ permalink: /shelfy/
 
 ## Shelfy: The Original
 
+{% include artifact-panel.html url="https://github.com/cobrien-snhu/Shelfy/tree/original-artifact" %}
+
 ## Shelfy Code Review Video
 <br/>
 <a href="https://youtu.be/FE8pGj7zcKc" target="_blank">2026 Capstone Project Code Review</a>
