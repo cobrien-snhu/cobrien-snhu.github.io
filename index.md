@@ -36,16 +36,10 @@ I need to fill this in but will probably do it at the last minute like I usually
             <span class="tech-tag">Room</span>
             <span class="tech-tag">MVVM</span>
          </div>
-         <a href="#shelfy" class="btn-primary">Explore Shelfy -></a>
+         <a href="/shelfy/" class="btn-primary">Explore Shelfy -></a>
    </div>
    <div class="project-preview">
       <img src="/assets/shelfy-preview.png"
            alt="Shelfy application interface">
    </div>
 </div>
-
-### Shelfy Code Review Video
-<br/>
-<a href="https://youtu.be/FE8pGj7zcKc" target="_blank">2026 Capstone Project Code Review</a>
-<br/><br/>
-
