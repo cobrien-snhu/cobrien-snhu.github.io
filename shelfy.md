@@ -24,8 +24,9 @@ permalink: /shelfy/
 
 ## Shelfy Code Review Video
 <br/>
-<a href="https://youtu.be/FE8pGj7zcKc" target="_blank">2026 Capstone Project Code Review</a>
-<br/><br/>
+{% include video-player.html video_id="FE8pGj7zcKc" title="2026 Capstone Project Code Review" %}
+<br/>
+[Watch on YouTube](https://youtu.be/FE8pGj7zcKc)
 
 <!-- Enhancement One -->
 <section class="enhancement" id="enhancement-one">
