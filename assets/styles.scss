@@ -256,6 +256,24 @@ html {
   }
 }
 
+// video player for code review
+.video-container {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  margin: 24px 0 32px;
+  background-color: $surfaceColour;
+  border: 1px solid $borderColour;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.video-container iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
 
 
 
