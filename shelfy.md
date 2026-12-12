@@ -37,12 +37,7 @@ permalink: /shelfy/
   <div class="enhancement-content" markdown="1">
     <!-- narrative goes here -->
   </div>
-  <div class="artifact-panel">
-    <span class="section-eyebrow">Project Artifacts</span>
-    <div class="artifact-actions">
-      <a href="source_code" class="btn-secondary">View Source Code -></a>
-    </div>
-  </div>
+{% include artifact-panel.html url="source_url" %}
 </section>
 
 <!-- Enhancement Two -->
@@ -57,12 +52,7 @@ permalink: /shelfy/
   <div class="enhancement-content" markdown="2">
     <!-- narrative goes here -->
   </div>
-  <div class="artifact-panel">
-    <span class="section-eyebrow">Project Artifacts</span>
-    <div class="artifact-actions">
-      <a href="source_code" class="btn-secondary">View Source Code -></a>
-    </div>
-  </div>
+{% include artifact-panel.html url="source_url" %}
 </section>
 
 <!-- Enhancement Three -->
@@ -77,10 +67,5 @@ permalink: /shelfy/
   <div class="enhancement-content" markdown="3">
     <!-- narrative goes here -->
   </div>
-  <div class="artifact-panel">
-    <span class="section-eyebrow">Project Artifacts</span>
-    <div class="artifact-actions">
-      <a href="source_code" class="btn-secondary">View Source Code -></a>
-    </div>
-  </div>
+{% include artifact-panel.html url="source_url" %}
 </section>
